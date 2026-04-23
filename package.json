@@ -1,0 +1,9 @@
+{
+  "name": "social-feed-monitor",
+  "version": "1.0.0",
+  "description": "Automated social feed monitoring with Libretto + Craft Agent",
+  "type": "commonjs",
+  "dependencies": {
+    "libretto": "^0.6.7"
+  }
+}

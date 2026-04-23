@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "automations": {
+    "SchedulerTick": [
+      {
+        "name": "Scroll X - Morning",
+        "cron": "0 10 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "scroll-x"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @scroll-x skill"
+          }
+        ]
+      },
+      {
+        "name": "Scroll X - Afternoon",
+        "cron": "0 13 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "scroll-x"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @scroll-x skill"
+          }
+        ]
+      },
+      {
+        "name": "Scroll LinkedIn - Morning",
+        "cron": "0 10 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "scroll-linkedin"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @scroll-linkedin skill"
+          }
+        ]
+      },
+      {
+        "name": "Scroll LinkedIn - Afternoon",
+        "cron": "0 13 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "scroll-linkedin"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @scroll-linkedin skill"
+          }
+        ]
+      },
+      {
+        "name": "Reddit Monitor - Morning",
+        "cron": "0 10 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "reddit-monitor"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @reddit-monitor skill"
+          }
+        ]
+      },
+      {
+        "name": "Reddit Monitor - Afternoon",
+        "cron": "0 13 * * *",
+        "timezone": "America/Los_Angeles",
+        "permissionMode": "allow-all",
+        "labels": ["scheduled", "reddit-monitor"],
+        "actions": [
+          {
+            "type": "prompt",
+            "prompt": "Run the @reddit-monitor skill"
+          }
+        ]
+      }
+    ]
+  }
+}
